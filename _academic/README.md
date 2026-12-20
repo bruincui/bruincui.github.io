@@ -1,3 +1,5 @@
-# Academic homepage
+# Academic site maintenance
 
-Maintenance source files.
+The home page and full first-/corresponding-author publication list are plain HTML. Edit `_academic/home.template.html` for bio, research, funding, honors, or teaching. Edit `_data/academic_publications.json` for publication metadata, `selected` to appear on the home page, and `corresponding` for the owner's verified corresponding-author status. Run `python3 _academic/build.py` from repository root and commit the regenerated `index.html` and `publications/index.html` with the source changes. The existing GitHub Pages workflow can publish the generated static files. Other legacy files stay in repository history; the old teaching, students and activity paths redirect to the current home page. Do not infer corresponding-author status from author order. Do not publish nonpublic or unverified submissions.
+
+Editorial policy: retain first-/corresponding-author English papers in CCF A/B or CAS Zone 1. All IEEE and ACM Transactions journals and ACL Findings papers are explicit exceptions (retain them if the author criterion is met). Chinese papers: 计算机学报, 软件学报, or 计算机研究与发展 only. Use the actual publication venue, including Findings, without implying it is a CCF main-conference paper. Check rankings and authorship before adding entries.
