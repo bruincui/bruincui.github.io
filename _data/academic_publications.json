@@ -1,0 +1,1573 @@
+[
+  {
+    "key": "pmlr-v306-gong26d",
+    "year": 2026,
+    "title": "Curriculum Reinforcement Learning for Black-Box Prompt Tuning via Large Language Models",
+    "authors": [
+      {
+        "name": "Shuai Gong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Xiaolin Dong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Linwei Fan",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "International Conference on Machine Learning (ICML)",
+    "paper": "https://proceedings.mlr.press/v306/gong26d.html",
+    "code": "https://github.com/GongShuai8210/CRL-BPT",
+    "selected": true,
+    "source": null
+  },
+  {
+    "key": "gong2026token",
+    "year": 2026,
+    "title": "Token-Level Prompt Mixture With Parameter-Free Routing for Federated Domain Generalization",
+    "authors": [
+      {
+        "name": "Shuai Gong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Xiaolin Dong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiushan Nie",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Lei Zhu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiaojun Chang",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "IEEE Transactions on Image Processing (TIP)",
+    "paper": "https://doi.org/10.1109/TIP.2026.3652431",
+    "code": "https://github.com/GongShuai8210/TRIP",
+    "selected": true,
+    "source": null
+  },
+  {
+    "key": "gong2026federated",
+    "year": 2026,
+    "title": "Federated Domain Generalization via Prompt Learning and Aggregation",
+    "authors": [
+      {
+        "name": "Shuai Gong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Wenna Wang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiushan Nie",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Lei Zhu",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "IEEE Transactions on Information Forensics and Security (TIFS)",
+    "paper": "https://doi.org/10.1109/TIFS.2026.3655520",
+    "code": "https://github.com/GongShuai8210/PLAN",
+    "selected": true,
+    "source": null
+  },
+  {
+    "key": "zhang2026collaborative",
+    "year": 2026,
+    "title": "Collaborative Model and Data Adaptation at Test Time",
+    "authors": [
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Fujun Yang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Shuai Gong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Wenna Wang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xue Lin",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yonggang Qi",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Lei Zhu",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)",
+    "paper": "https://doi.org/10.1109/TCSVT.2026.3661181",
+    "code": "https://github.com/yangfujun215/CMDA",
+    "selected": true,
+    "source": null
+  },
+  {
+    "key": "2026.findings-emnlp.886",
+    "year": 2026,
+    "title": "Distilling Multimodal Evolution with Adaptive Anchors for Cloud-Edge Collaborative MLLMs",
+    "authors": [
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Qilong Song",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Shuai Gong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Fujun Yang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Wenna Wang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Peiguang Lin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP",
+    "paper": "https://aclanthology.org/2026.findings-emnlp.886/",
+    "code": null,
+    "selected": true,
+    "source": null
+  },
+  {
+    "key": "DBLP:journals/tip/CuiLGZZL25",
+    "year": 2025,
+    "title": "When Adversarial Training Meets Prompt Tuning: Adversarial Dual Prompt Tuning for Unsupervised Domain Adaptation",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Ziyi Liu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shuai Gong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Lei Zhu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Hui Liu",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "IEEE Transactions on Image Processing (TIP)",
+    "paper": "https://dblp.org/rec/journals/tip/CuiLGZZL25.html",
+    "code": "https://github.com/Liuziyi1999/ADAPT",
+    "selected": true,
+    "source": null
+  },
+  {
+    "key": "DBLP:conf/aaai/MengCDG25",
+    "year": 2025,
+    "title": "Black-Box Test-Time Prompt Tuning for Vision-Language Models",
+    "authors": [
+      {
+        "name": "Fan'an Meng",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Hongjun Dai",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shuai Gong",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "39th Annual AAAI Conference on Artificial Intelligence (AAAI)",
+    "paper": "https://dblp.org/rec/conf/aaai/MengCDG25.html",
+    "code": "https://github.com/MFAaaaaaa/B2TPT",
+    "selected": true,
+    "source": null
+  },
+  {
+    "key": "cui2025dynamic",
+    "year": 2025,
+    "title": "Dynamic Prompt Allocation and Tuning for Continual Test-time Adaptation",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Yongrui Zhen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shuai Gong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Hui Liu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "YiLong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "SCIENCE CHINA Information Sciences (SCIS)",
+    "paper": null,
+    "code": "https://github.com/Cadezzyr/PAINT",
+    "selected": true,
+    "source": null
+  },
+  {
+    "key": "DBLP:journals/eswa/ZhangDDZLC25",
+    "year": 2025,
+    "title": "Pairwise Dual-Level Alignment for Cross-Prompt Automated Essay Scoring",
+    "authors": [
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jiqin Deng",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiaolin Dong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Hongyan Zhao",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Kailin Liu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      }
+    ],
+    "venue": "Expert Systems with Applications (ESWA)",
+    "paper": "https://dblp.org/rec/journals/eswa/ZhangDDZLC25.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "liu2025consistency",
+    "year": 2025,
+    "title": "Consistency-guided Multi-Source-Free Domain Adaptation",
+    "authors": [
+      {
+        "name": "Ziyi Liu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Fan’an Meng",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shuai Gong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Muzhi Xi",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Lei Li",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "Engineering Applications of Artificial Intelligence (EAAI)",
+    "paper": null,
+    "code": "https://github.com/Liuziyi1999/CODA",
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "zhang2025crad",
+    "year": 2025,
+    "title": "基于类别对抗联合学习的跨提示自动作文评分方法",
+    "authors": [
+      {
+        "name": "张春云",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "赵洪焱",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "邓纪钦",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "崔超然",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "董晓琳",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "陈竹敏",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "计算机研究与发展",
+    "paper": "https://doi.org/10.7544/issn1000-1239.202440266",
+    "code": null,
+    "selected": false,
+    "source": "https://crad.ict.ac.cn/cn/article/pdf/preview/10.7544/issn1000-1239.202440266.pdf"
+  },
+  {
+    "key": "zhang2025atop",
+    "year": 2025,
+    "title": "Adversarial Topic-Aware Prompt-Tuning for Cross-Topic Automated Essay Scoring",
+    "authors": [
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Hongyan Zhao",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Qilong Song",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Zhiqing Lu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shuai Gong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Kailin Liu",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "European Conference on Artificial Intelligence (ECAI)",
+    "paper": "https://doi.org/10.3233/FAIA251274",
+    "code": null,
+    "selected": false,
+    "source": "https://arxiv.org/html/2508.05987"
+  },
+  {
+    "key": "DBLP:journals/tcsv/CuiMZLZGL24",
+    "year": 2024,
+    "title": "Adversarial Source Generation for Source-Free Domain Adaptation",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Fan'an Meng",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Ziyi Liu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Lei Zhu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shuai Gong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xue Lin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)",
+    "paper": "https://dblp.org/rec/journals/tcsv/CuiMZLZGL24.html",
+    "code": "https://github.com/MFAaaaaaa/ASOGE",
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:journals/tlt/ZhangMCYXZM24",
+    "year": 2024,
+    "title": "CoSKT: A Collaborative Self-Supervised Learning Method for Knowledge Tracing",
+    "authors": [
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Hebo Ma",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Yumo Yao",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Weiran Xu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yunfeng Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yuling Ma",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "IEEE Transactions on Learning Technologies (TLT)",
+    "paper": "https://dblp.org/rec/journals/tlt/ZhangMCYXZM24.html",
+    "code": "https://github.com/lucky7-code/CoSKT",
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:journals/tnn/CuiZMWGCY24",
+    "year": 2024,
+    "title": "Tri-Branch Convolutional Neural Networks for Top-k Focused Academic Performance Prediction",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Jian Zong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yuling Ma",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xinhua Wang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Lei Guo",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Meng Chen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems (TNNLS)",
+    "paper": "https://dblp.org/rec/journals/tnn/CuiZMWGCY24.html",
+    "code": "https://github.com/ZongJ1111/Academic-Performance-Prediction",
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:journals/tois/CuiYZMMRZK24",
+    "year": 2024,
+    "title": "DGEKT: A Dual Graph Ensemble Learning Method for Knowledge Tracing",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Yumo Yao",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Hebo Ma",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yuling Ma",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Zhaochun Ren",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chen Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "James Ko",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "ACM Transactions on Information Systems (TOIS)",
+    "paper": "https://dblp.org/rec/journals/tois/CuiYZMMRZK24.html",
+    "code": "https://github.com/Yumo216/DGEKT",
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "cui2024model",
+    "year": 2024,
+    "title": "Model-Agnostic Counterfactual Reasoning for Identifying and Mitigating Answer Bias in Knowledge Tracing",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Hebo Ma",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiaolin Dong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chen Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yumo Yao",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Meng Chen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yuling Ma",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "Neural Networks",
+    "paper": null,
+    "code": "https://github.com/lucky7-code/CORE",
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:journals/pr/CuiLZGW23",
+    "year": 2023,
+    "title": "Temporal-Relational hypergraph tri-Attention networks for stock trend prediction",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Xiaojie Li",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Weili Guan",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Meng Wang",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "Pattern Recognition",
+    "paper": "https://dblp.org/rec/journals/pr/CuiLZGW23.html",
+    "code": "https://github.com/lixiaojieff/HGTAN",
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "20232494",
+    "year": 2023,
+    "title": "基于深度多任务学习的图像美感与情感联合预测研究",
+    "authors": [
+      {
+        "name": "申朕",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "崔超然",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "董桂鑫",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "余俊",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "黄瑾",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "尹义龙",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "软件学报",
+    "paper": "https://doi.org/10.13328/j.cnki.jos.006487",
+    "code": "https://github.com/zhenshen-mla/Aesthetic-Emotion-Dataset",
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:journals/tcsv/CuiSHCXWY22",
+    "year": 2022,
+    "title": "Adaptive Feature Aggregation in Deep Multi-Task Convolutional Neural Networks",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Zhen Shen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jin Huang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Meng Chen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Mingliang Xu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Meng Wang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)",
+    "paper": "https://dblp.org/rec/journals/tcsv/CuiSHCXWY22.html",
+    "code": "https://github.com/zhenshen-mla/AFANet",
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:conf/icassp/LiCCDZ22",
+    "year": 2022,
+    "title": "Hypergraph-Based Reinforcement Learning for Stock Portfolio Selection",
+    "authors": [
+      {
+        "name": "Xiaojie Li",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Donglin Cao",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Juan Du",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "paper": "https://dblp.org/rec/conf/icassp/LiCCDZ22.html",
+    "code": "https://github.com/lixiaojieff/stock-portfolio",
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "yao2022student",
+    "year": 2022,
+    "title": "基于校园上网行为感知的学生成绩预测方法",
+    "authors": [
+      {
+        "name": "姚丽",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "崔超然",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "马乐乐",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "王飞超",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "马玉玲",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "陈勐",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "尹义龙",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "计算机研究与发展",
+    "paper": null,
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:journals/isci/CuiYSWNY20",
+    "year": 2020,
+    "title": "Personalized Image Quality Assessment with Social-Sensed Aesthetic Preference",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Wenya Yang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Cheng Shi",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Meng Wang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiushan Nie",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "Information Sciences",
+    "paper": "https://dblp.org/rec/journals/isci/CuiYSWNY20.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:journals/tomccap/CuiLNJY20a",
+    "year": 2020,
+    "title": "Social-sensed Image Aesthetics Assessment",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Peiguang Lin",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiushan Nie",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Muwei Jian",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)",
+    "paper": "https://dblp.org/rec/journals/tomccap/CuiLNJY20a.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:conf/cikm/ShenCHZCY20",
+    "year": 2020,
+    "title": "Deep Adaptive Feature Aggregation in Multi-task Convolutional Neural Networks",
+    "authors": [
+      {
+        "name": "Zhen Shen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Jin Huang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jian Zong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Meng Chen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "Conference on Information and Knowledge Management (CIKM)",
+    "paper": "https://dblp.org/rec/conf/cikm/ShenCHZCY20.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:conf/cikm/ZongCMYCY20",
+    "year": 2020,
+    "title": "Behavior-driven Student Performance Prediction with Tri-branch Convolutional Neural Network",
+    "authors": [
+      {
+        "name": "Jian Zong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Yuling Ma",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Li Yao",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Meng Chen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "Conference on Information and Knowledge Management (CIKM)",
+    "paper": "https://dblp.org/rec/conf/cikm/ZongCMYCY20.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:conf/icassp/HuangCZSYY20",
+    "year": 2020,
+    "title": "Learning Multi-Scale Attentive Features for Series Photo Selection",
+    "authors": [
+      {
+        "name": "Jin Huang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Chunyun Zhang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Zhen Shen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jun Yu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "paper": "https://dblp.org/rec/conf/icassp/HuangCZSYY20.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:conf/ijcai/HanGCY20",
+    "year": 2020,
+    "title": "Towards Accurate and Robust Domain Adaptation under Noisy Environments",
+    "authors": [
+      {
+        "name": "Zhongyi Han",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xian-Jin Gui",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "29th International Joint Conference on Artificial Intelligence (IJCAI)",
+    "paper": "https://dblp.org/rec/conf/ijcai/HanGCY20.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "ma2020multitask",
+    "year": 2020,
+    "title": "Multi-task MIML learning for pre-course student performance prediction",
+    "authors": [
+      {
+        "name": "Yuling Ma",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Jun Yu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jie Guo",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Gongping Yang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "Frontiers of Computer Science",
+    "paper": "https://doi.org/10.1007/s11704-019-9062-8",
+    "code": null,
+    "selected": false,
+    "source": "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-019-9062-8"
+  },
+  {
+    "key": "DBLP:journals/tmm/CuiLLNZY19",
+    "year": 2019,
+    "title": "Distribution-Oriented Aesthetics Assessment With Semantic-Aware Hybrid Network",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Huihui Liu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Tao Lian",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Liqiang Nie",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Lei Zhu",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "IEEE Transactions on Multimedia (TMM)",
+    "paper": "https://dblp.org/rec/journals/tmm/CuiLLNZY19.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:journals/tist/CuiSNHM17",
+    "year": 2017,
+    "title": "Augmented Collaborative Filtering for Sparseness Reduction in Personalized POI Recommendation",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Jialie Shen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Liqiang Nie",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Richang Hong",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jun Ma",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "ACM Transactions on Intelligent Systems and Technology (TIST)",
+    "paper": "https://dblp.org/rec/journals/tist/CuiSNHM17.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:conf/cikm/DengCFNY17",
+    "year": 2017,
+    "title": "Personalized Image Aesthetics Assessment",
+    "authors": [
+      {
+        "name": "Xiang Deng",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": true
+      },
+      {
+        "name": "Huidi Fang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiushan Nie",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "Conference on Information and Knowledge Management (CIKM)",
+    "paper": "https://dblp.org/rec/conf/cikm/DengCFNY17.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:conf/sigir/CuiFDNDY17",
+    "year": 2017,
+    "title": "Distribution-oriented Aesthetics Assessment for Image Search",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Huidi Fang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiang Deng",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiushan Nie",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Hongshuai Dai",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yilong Yin",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "40th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "paper": "https://dblp.org/rec/conf/sigir/CuiFDNDY17.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:journals/jasis/CuiMLCW15",
+    "year": 2015,
+    "title": "Improving image annotation via ranking-oriented neighbor search and learning-based keyword propagation",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Jun Ma",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Tao Lian",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Zhumin Chen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shuaiqiang Wang",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "Journal of the Association for Information Science and Technology (JASIST)",
+    "paper": "https://dblp.org/rec/journals/jasis/CuiMLCW15.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:conf/mm/CuiSML15",
+    "year": 2015,
+    "title": "Social Tag Relevance Estimation via Ranking-Oriented Neighbour Voting",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Jialie Shen",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jun Ma",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Tao Lian",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "23rd ACM International Conference on Multimedia (MM)",
+    "paper": "https://dblp.org/rec/conf/mm/CuiSML15.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "DBLP:conf/sigir/CuiMLWR13",
+    "year": 2013,
+    "title": "Ranking-oriented nearest-neighbor based method for automatic image annotation",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Jun Ma",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Tao Lian",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiaofang Wang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Zhaochun Ren",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "36th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "paper": "https://dblp.org/rec/conf/sigir/CuiMLWR13.html",
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "JSJX201303017",
+    "year": 2013,
+    "title": "一种结合相关性和多样性的图像标签推荐方法",
+    "authors": [
+      {
+        "name": "崔超然",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "马军",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "计算机学报",
+    "paper": null,
+    "code": null,
+    "selected": false,
+    "source": null
+  },
+  {
+    "key": "cui2012semantically",
+    "year": 2012,
+    "title": "Semantically coherent image annotation with a learning-based keyword propagation strategy",
+    "authors": [
+      {
+        "name": "Chaoran Cui",
+        "self": true,
+        "corresponding": false
+      },
+      {
+        "name": "Jun Ma",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shuaiqiang Wang",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shuai Gao",
+        "self": false,
+        "corresponding": false
+      },
+      {
+        "name": "Tao Lian",
+        "self": false,
+        "corresponding": false
+      }
+    ],
+    "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+    "paper": "https://doi.org/10.1145/2396761.2398657",
+    "code": null,
+    "selected": false,
+    "source": "https://ir.webis.de/anthology/publications/rec%2Bconf%2Bcikm%2BCuiMWGL12"
+  }
+]
